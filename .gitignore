@@ -1,0 +1,76 @@
+# # C++ / CMake .gitignore
+
+# ## 构建系统与构建产物 (Build system & Artifacts)
+
+# CMake 生成的临时文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+
+# 我们用于存放编译结果的 build 目录
+build/
+build-*/
+
+# 编译后的库文件和目标文件
+*.a
+*.so
+*.o
+*.obj
+*.lib
+*.dll
+*.dylib
+*.pdb
+*.exp
+
+# 编译后的可执行文件 (包括Windows的.exe)
+*.exe
+*.out
+*.app
+
+# 特别为本项目指定的可执行文件名
+threadpoolxx
+
+
+# ## IDE 和编辑器配置 (IDE & Editor configuration)
+
+# Visual Studio Code
+.vscode/
+
+# CLion / IntelliJ
+.idea/
+
+# Visual Studio
+.vs/
+*.sln.docstates
+*.suo
+*.user
+*.vcxproj.user
+*.vcxproj.filters
+
+
+# ## 操作系统生成的文件 (OS-generated files)
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux / Vim
+*~
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+
+# ## 日志与临时文件 (Logs & Temporary files)
+*.log
+*.tmp
+temp/
