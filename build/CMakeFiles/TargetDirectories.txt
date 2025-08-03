@@ -1,0 +1,3 @@
+/home/fmy/projects/threadpoolxx/build/CMakeFiles/threadpoolxx.dir
+/home/fmy/projects/threadpoolxx/build/CMakeFiles/edit_cache.dir
+/home/fmy/projects/threadpoolxx/build/CMakeFiles/rebuild_cache.dir
